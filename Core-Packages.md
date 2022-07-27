@@ -10,3 +10,8 @@
 - kdesu
 - polkit-kde-agent
 - xdg-desktop-portal-kde
+- ffmpegthumbs: thumbnail para vídeos no gerenciador de arquivos.
+- kio-extras
+- kio-gdrive
+
+## 
